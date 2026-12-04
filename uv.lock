@@ -161,7 +161,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "ass", specifier = "~=1.0.3" },
-    { name = "jetpytools", specifier = "~=3.2.0" },
+    { name = "jetpytools", specifier = "~=3.3.1" },
     { name = "muxtools", specifier = "~=0.5.0" },
     { name = "pydantic", specifier = "~=2.14.4" },
     { name = "vapoursynth", specifier = ">=77" },
@@ -433,14 +433,14 @@ wheels = [
 
 [[package]]
 name = "jetpytools"
-version = "3.2.0"
+version = "3.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/87/37/6c941547913727f6479464d557d35a0b38574d2d1047bc09285e076bcdfc/jetpytools-3.2.0.tar.gz", hash = "sha256:d40b52b97e0e891bd827b1d8452f6da1da78f90b1ea814bc21c2117c864a6a79", size = 28585, upload-time = "2026-10-10T19:20:43.677Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/95/9f/dcab129fa3468e4905970fb0927d9f927d9df6d99139077b2d0bb2cd5811/jetpytools-3.3.1.tar.gz", hash = "sha256:ac2c62780cb444ff56943a1326f81baeda6db81527396b3280f732bc01196a37", size = 28844, upload-time = "2026-12-04T17:24:20.935Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/13/c0241774de10eddb51c7b7c92b9c21d6af130989ffa36d7bdb63dd290f87/jetpytools-3.2.0-py3-none-any.whl", hash = "sha256:848594ca3eba0e8d1fd3a87ade3a05956c056172cbc0ac914e0920aa1befbe85", size = 32979, upload-time = "2026-10-10T19:20:42.051Z" },
+    { url = "https://files.pythonhosted.org/packages/19/0b/f3f6a4d76a76c5144d3f1d473a44570c79ed15ebc740a3c43ed842ef9392/jetpytools-3.3.1-py3-none-any.whl", hash = "sha256:831420b61f2c743cd7e36f322b5542dc48796a23985dbd2cf6a990ebec0aedc8", size = 33291, upload-time = "2026-12-04T17:24:19.846Z" },
 ]
 
 [[package]]
@@ -1228,7 +1228,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "h11" },
     { name = "jh2" },
-    { name = "qh3", marker = "((platform_machine == 'AMD64' and platform_python_implementation == 'CPython') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython') or (platform_machine == 'i686' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython') or (platform_machine == 's390x' and platform_python_implementation == 'CPython') or (platform_machine == 'x86' and platform_python_implementation == 'CPython') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython')) and (sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32')" },
+    { name = "qh3", marker = "((platform_machine == 'AMD64' and platform_python_implementation == 'CPython') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython') or (platform_machine == 'i686' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython') or (platform_machine == 's390x' and platform_python_implementation == 'CPython') or (platform_machine == 'x86' and platform_python_implementation == 'CPython') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython')) and (sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32') or platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and (sys_platform == 'linux' or sys_platform == 'win32')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/fd/30/cf3f81c6c160275c8c0205fd241ff099b5ff2c95cf0463dbde00f9438fad/urllib3_future-2.25.907.tar.gz", hash = "sha256:bbfd8540fc8350200fb7f96441fc53b6209adbd7ce87498744492dc3174fb662", size = 1708257, upload-time = "2026-11-19T09:46:02.591Z" }
 wheels = [
