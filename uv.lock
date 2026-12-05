@@ -161,7 +161,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "ass", specifier = "~=1.0.3" },
-    { name = "jetpytools", specifier = "~=3.3.1" },
+    { name = "jetpytools", specifier = "~=3.3.2" },
     { name = "muxtools", specifier = "~=0.5.0" },
     { name = "pydantic", specifier = "~=2.14.4" },
     { name = "vapoursynth", specifier = ">=77" },
@@ -433,14 +433,14 @@ wheels = [
 
 [[package]]
 name = "jetpytools"
-version = "3.3.1"
+version = "3.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/95/9f/dcab129fa3468e4905970fb0927d9f927d9df6d99139077b2d0bb2cd5811/jetpytools-3.3.1.tar.gz", hash = "sha256:ac2c62780cb444ff56943a1326f81baeda6db81527396b3280f732bc01196a37", size = 28844, upload-time = "2026-12-04T17:24:20.935Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/8e/a2bac7aff00b0016ba0ceba14cd407dc5755de92581f07bb13ec08a14d1b/jetpytools-3.3.2.tar.gz", hash = "sha256:d15134ceb3fd5a6472d62f7afcd7425699ccdcff8cb63e6026ad95d9f98e67b5", size = 29328, upload-time = "2026-12-04T23:55:31.016Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/0b/f3f6a4d76a76c5144d3f1d473a44570c79ed15ebc740a3c43ed842ef9392/jetpytools-3.3.1-py3-none-any.whl", hash = "sha256:831420b61f2c743cd7e36f322b5542dc48796a23985dbd2cf6a990ebec0aedc8", size = 33291, upload-time = "2026-12-04T17:24:19.846Z" },
+    { url = "https://files.pythonhosted.org/packages/db/74/a26f07ec55a6dfdcdd0635a324b2cd7d5f53066f272bbf6ce9d5d47c1037/jetpytools-3.3.2-py3-none-any.whl", hash = "sha256:f1db42348d2276fac6c42c6742c786d6a51d26c9933d94525e02531e65033983", size = 33464, upload-time = "2026-12-04T23:55:29.825Z" },
 ]
 
 [[package]]
