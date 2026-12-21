@@ -56,15 +56,13 @@ LOFT_MOON_FIRA_DEFAULT = Style(
     margin_l=275,
     margin_r=275,
     margin_v=60,
-    **(
-        default_style_args
-        | {
-            "bold": False,
-            "secondary_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
-            "outline_color": Color(r=0x1F, g=0x29, b=0x12, a=0x00),
-            "back_color": Color(r=0x1F, g=0x29, b=0x12, a=0xA0),
-        }
-    ),
+    **{
+        **default_style_args,
+        "bold": False,
+        "secondary_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
+        "outline_color": Color(r=0x1F, g=0x29, b=0x12, a=0x00),
+        "back_color": Color(r=0x1F, g=0x29, b=0x12, a=0xA0),
+    },
 )
 
 LOFT_MOON_FIRA_ALT = edit_style(
@@ -83,16 +81,14 @@ LOFT_MOON_SIGNS = Style(
     margin_l=0,
     margin_r=0,
     margin_v=0,
-    **(
-        default_style_args
-        | {
-            "bold": False,
-            "alignment": 5,
-            "secondary_color": Color(r=0xFF, g=0xFF, b=0xFF, a=0x00),
-            "outline_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
-            "back_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
-        }
-    ),
+    **{
+        **default_style_args,
+        "bold": False,
+        "alignment": 5,
+        "secondary_color": Color(r=0xFF, g=0xFF, b=0xFF, a=0x00),
+        "outline_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
+        "back_color": Color(r=0x00, g=0x00, b=0x00, a=0x00),
+    },
 )
 
 LOFT_MOON_FIRA_PRESET = [
