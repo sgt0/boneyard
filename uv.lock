@@ -162,7 +162,7 @@ dev = [
 requires-dist = [
     { name = "ass", specifier = "~=1.0.3" },
     { name = "jetpytools", specifier = "~=3.3.2" },
-    { name = "muxtools", specifier = "~=0.5.0" },
+    { name = "muxtools", specifier = "~=0.5.1" },
     { name = "pydantic", specifier = "~=2.14.4" },
     { name = "vapoursynth", specifier = ">=77" },
     { name = "vapoursynth-cambi", specifier = "~=1.4.0" },
@@ -710,7 +710,7 @@ wheels = [
 
 [[package]]
 name = "muxtools"
-version = "0.5.0"
+version = "0.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ass" },
@@ -723,6 +723,7 @@ dependencies = [
     { name = "language-data" },
     { name = "mkvinfo" },
     { name = "niquests" },
+    { name = "numpy" },
     { name = "platformdirs" },
     { name = "psutil" },
     { name = "py-cpuinfo2" },
@@ -733,9 +734,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "videotimestamps" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/25/37/a89c77cf90f9d3ad130fa29ed512fc8885c07c7f1a487ea15eebc25e8e55/muxtools-0.5.0.tar.gz", hash = "sha256:90eded08f75831cf923eaacad2b558b9608cc2b3f4b7185c8491621b6a30be6a", size = 250206, upload-time = "2026-11-09T23:19:02.418Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/1f/e3e4ccdc3fb969ac6a6b1dc25d1ba3d37917e61b87cc1064571c06bced8b/muxtools-0.5.1.tar.gz", hash = "sha256:3c664bee540df77687db76eb0c954f81848cee084d68a946423563929c485ba2", size = 275634, upload-time = "2026-12-28T20:34:24.506Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/aa/4eab105b04862270644266316851a8292d6777efcfedbeede1c55110b188/muxtools-0.5.0-py3-none-any.whl", hash = "sha256:e13d4e26e158ca842a5492f004d73ef8fbe010245669103fa43ea473a18e02ab", size = 139608, upload-time = "2026-11-09T23:19:00.45Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/bf/b0ff5c7f5eb6ddec5f9ef34ef3b5be6bab58c0dfe1b479e7b4dcffa74e39/muxtools-0.5.1-py3-none-any.whl", hash = "sha256:2c8b3d6cab5ec47c89d06c7e312d10cdb71d468be75fcf1047e178ee578da003", size = 155391, upload-time = "2026-12-28T20:34:23.328Z" },
 ]
 
 [[package]]
